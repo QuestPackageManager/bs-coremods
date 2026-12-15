@@ -1178,13 +1178,19 @@
         ]
     },
     "1.45.3_30054": {
-        "lastUpdated": "2026-10-31T06:12:35Z",
+        "lastUpdated": "2026-12-15T03:41:52Z",
         "mods": [
             {
                 "id": "custom-types",
                 "version": "0.21.2",
                 "downloadLink": "https://github.com/QuestPackageManager/Il2CppQuestTypePatching/releases/download/v0.21.2/CustomTypes.qmod",
                 "filename": "CustomTypes_v0_21_2.qmod"
+            },
+            {
+                "id": "beatsaber-hook",
+                "version": "9.5.3",
+                "downloadLink": "https://github.com/QuestPackageManager/beatsaber-hook/releases/download/v9.5.3/beatsaber-hook.qmod",
+                "filename": "beatsaber-hook_v9_5_3.qmod"
             },
             {
                 "id": "lapiz",
