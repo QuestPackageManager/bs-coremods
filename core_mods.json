@@ -1260,9 +1260,9 @@
             },
             {
                 "id": "BSFixes",
-                "version": "1.0.0",
-                "downloadLink": "https://github.com/bsq-ports/BSFixes/releases/download/v1.0.0/BSFixes.qmod",
-                "filename": "BSFixes_v1_0_0.qmod"
+                "version": "1.0.2",
+                "downloadLink": "https://github.com/bsq-ports/BSFixes/releases/download/v1.0.2/BSFixes.qmod",
+                "filename": "BSFixes_v1_0_2.qmod"
             }
         ]
     }
