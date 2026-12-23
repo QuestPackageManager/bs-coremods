@@ -1265,5 +1265,94 @@
                 "filename": "BSFixes_v1_0_2.qmod"
             }
         ]
+    },
+    "1.47.0_38915": {
+        "lastUpdated": "2026-12-23T08:05:03Z",
+        "mods": [
+            {
+                "id": "custom-types",
+                "version": "1.1.0",
+                "downloadLink": "https://github.com/QuestPackageManager/Il2CppQuestTypePatching/releases/download/v1.1.0/CustomTypes.qmod",
+                "filename": "CustomTypes_v1_1_0.qmod"
+            },
+            {
+                "id": "beatsaber-hook",
+                "version": "10.0.0",
+                "downloadLink": "https://github.com/QuestPackageManager/beatsaber-hook/releases/download/v10.0.0/beatsaber-hook.qmod",
+                "filename": "beatsaber-hook_v10_0_0.qmod"
+            },
+            {
+                "id": "lapiz",
+                "version": "0.4.0",
+                "downloadLink": "https://github.com/raineaeternal/Lapiz/releases/download/v0.4.0/Lapiz.qmod",
+                "filename": "Lapiz_v0_4_0.qmod"
+            },
+            {
+                "id": "bsml",
+                "version": "0.7.0",
+                "downloadLink": "https://github.com/bsq-ports/Quest-BSML/releases/download/v0.7.0/BSML.qmod",
+                "filename": "BSML_v0_7_0.qmod"
+            },
+            {
+                "id": "songcore",
+                "version": "1.4.0",
+                "downloadLink": "https://github.com/raineaeternal/Quest-SongCore/releases/download/v1.4.0/SongCore.qmod",
+                "filename": "SongCore_v1_4_0.qmod"
+            },
+            {
+                "id": "playlistcore",
+                "version": "1.7.4",
+                "downloadLink": "https://github.com/Metalit/PlaylistCore/releases/download/v1.7.4/PlaylistCore.qmod",
+                "filename": "PlaylistCore_v1_7_4.qmod"
+            },
+            {
+                "id": "paper2_scotland2",
+                "version": "4.8.1",
+                "downloadLink": "https://github.com/Fernthedev/paperlog/releases/download/v4.8.1/paper2_scotland2.qmod",
+                "filename": "paper2_scotland2_v4_8_1.qmod"
+            },
+            {
+                "id": "songdownloader",
+                "version": "0.10.0",
+                "downloadLink": "https://github.com/darknight1050/SongDownloader/releases/download/v0.10.0/SongDownloader.qmod",
+                "filename": "songdownloader_v0_10_0.qmod"
+            },
+            {
+                "id": "unicode",
+                "version": "0.2.0",
+                "downloadLink": "https://github.com/Metalit/UnicodeQuest/releases/download/v0.2.0/Unicode.qmod",
+                "filename": "unicode_v0_2_0.qmod"
+            },
+            {
+                "id": "datakeeper",
+                "version": "0.2.8",
+                "downloadLink": "https://github.com/Metalit/PlayerDataKeeper/releases/download/v0.2.8/PlayerDataKeeper.qmod",
+                "filename": "PlayerDataKeeper_v0_2_8.qmod"
+            },
+            {
+                "id": "metacore",
+                "version": "2.0.7",
+                "downloadLink": "https://github.com/Metalit/MetaCore/releases/download/v2.0.7/MetaCore.qmod",
+                "filename": "MetaCore_v2_0_7.qmod"
+            },
+            {
+                "id": "metacore-bs",
+                "version": "1.1.1",
+                "downloadLink": "https://github.com/Metalit/MetaCoreBS/releases/download/v1.1.1/MetaCoreBS.qmod",
+                "filename": "MetaCoreBS_v1_1_1.qmod"
+            },
+            {
+                "id": "FakeId",
+                "version": "0.1.14",
+                "downloadLink": "https://github.com/DanTheMan827-BeatSaber/Quest.FakeID/releases/download/v0.1.14%2B1.47.0_38915/Fake.ID.qmod",
+                "filename": "FakeId_v0_1_14.qmod"
+            },
+            {
+                "id": "BSFixes",
+                "version": "1.1.0",
+                "downloadLink": "https://github.com/bsq-ports/BSFixes/releases/download/v1.1.0/BSFixes.qmod",
+                "filename": "BSFixes_v1_1_0.qmod"
+            }
+        ]
     }
 }
