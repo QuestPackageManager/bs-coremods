@@ -1267,7 +1267,7 @@
         ]
     },
     "1.47.0_38915": {
-        "lastUpdated": "2026-12-24T22:03:10.130Z",
+        "lastUpdated": "2026-12-24T22:23:43.288Z",
         "mods": [
             {
                 "id": "custom-types",
@@ -1313,21 +1313,21 @@
             },
             {
                 "id": "songdownloader",
-                "version": "0.10.0",
-                "downloadLink": "https://github.com/darknight1050/SongDownloader/releases/download/v0.10.0/SongDownloader.qmod",
-                "filename": "songdownloader_v0_10_0.qmod"
+                "version": "0.10.1",
+                "downloadLink": "https://github.com/darknight1050/SongDownloader/releases/download/v0.10.1/SongDownloader.qmod",
+                "filename": "songdownloader_v0_10_1.qmod"
             },
             {
                 "id": "unicode",
-                "version": "0.2.0",
-                "downloadLink": "https://github.com/Metalit/UnicodeQuest/releases/download/v0.2.0/Unicode.qmod",
-                "filename": "unicode_v0_2_0.qmod"
+                "version": "0.2.1",
+                "downloadLink": "https://github.com/Metalit/UnicodeQuest/releases/download/v0.2.1/Unicode.qmod",
+                "filename": "unicode_v0_2_1.qmod"
             },
             {
                 "id": "datakeeper",
-                "version": "0.2.8",
-                "downloadLink": "https://github.com/Metalit/PlayerDataKeeper/releases/download/v0.2.8/PlayerDataKeeper.qmod",
-                "filename": "PlayerDataKeeper_v0_2_8.qmod"
+                "version": "0.2.9",
+                "downloadLink": "https://github.com/Metalit/PlayerDataKeeper/releases/download/v0.2.9/PlayerDataKeeper.qmod",
+                "filename": "PlayerDataKeeper_v0_2_9.qmod"
             },
             {
                 "id": "metacore",
